@@ -1,0 +1,84 @@
+
+.auth-container {
+  width: 550px;
+  margin: 60px auto;
+  background-color: #1a1a1a;      
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+}
+.auth-container h1 {
+  font-size: 26px;
+  color: #ff7a00;                   
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.auth-container input,
+.auth-container select {
+  background-color: #1a1a1a;
+  border: 2px solid #3a3a3a;
+  padding: 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+.auth-container input:focus,
+.auth-container select:focus {
+  border-color: #ff7a00;
+  box-shadow: 0 0 4px #ff7a00;
+}
+.auth-container button {
+  background-color: #ff7a00;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+
+.auth-container button:hover {
+  background-color: #ff8f1a;
+  transform: translateY(-2px);
+}
+
+.auth-container button:active {
+  transform: translateY(0px);
+}
+.auth-container .error {
+  margin-top: 20px;
+  color: #ff4444;
+  font-size: 14px;
+}
+.redirect-div {
+  display: flex;
+  justify-content: flex-end;
+
+}
+.auth-redirect-btn {
+  text-decoration: none;
+  color: whitesmoke;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  margin-top: 2em;
+  font-size: 12px;
+  
+}
+.auth-redirect-btn:hover {
+  color: #ff8f1a ;
+}
